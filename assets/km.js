@@ -1,11 +1,20 @@
 (() => {
-  // Menu móvel
+  const header = document.querySelector('.site-header');
   const btn = document.querySelector('[data-menu]'), nav = document.querySelector('[data-nav]');
+
+  // Cabeçalho ganha fundo ao rolar
+  const onScroll = () => header?.classList.toggle('is-scrolled', window.scrollY > 8 || header.classList.contains('menu-open'));
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Menu móvel
   const setMenu = open => {
     if (!btn) return;
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
     nav?.classList.toggle('is-open', open);
+    header?.classList.toggle('menu-open', open);
+    onScroll();
   };
   btn?.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
   nav?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
@@ -20,27 +29,6 @@
     const t = norm(new URL(a.href).pathname);
     if (t && (here === t || here.startsWith(t + '/'))) a.setAttribute('aria-current', 'page');
   });
-
-  // Seletor de produtos: teclas 1, 2, 3 ou clique
-  const sw = document.querySelector('[data-switcher]');
-  if (sw) {
-    const keys = [...sw.querySelectorAll('[data-key]')];
-    const slides = [...sw.querySelectorAll('[data-slide]')];
-    const captions = [...sw.querySelectorAll('[data-caption]')];
-    const show = i => {
-      keys.forEach((k, j) => k.setAttribute('aria-pressed', String(i === j)));
-      slides.forEach((s, j) => s.classList.toggle('is-active', i === j));
-      captions.forEach((c, j) => { c.hidden = i !== j; });
-    };
-    keys.forEach((k, i) => k.addEventListener('click', () => show(i)));
-    document.addEventListener('keydown', e => {
-      if (e.altKey || e.ctrlKey || e.metaKey) return;
-      const tag = (e.target.tagName || '').toLowerCase();
-      if (tag === 'input' || tag === 'textarea' || e.target.isContentEditable) return;
-      const n = Number(e.key);
-      if (n >= 1 && n <= keys.length) show(n - 1);
-    });
-  }
 
   // Filtro do catálogo
   document.querySelectorAll('[data-filter-group]').forEach(group => {

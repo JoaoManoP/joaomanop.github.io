@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Keymouse Productions">
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#16181d"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#ff3b47"/>
   <path d="M16 14h7v18l16-18h9L31 32l18 19h-9L23 36v15h-7z" fill="#ffffff"/>
-  <path d="M43 40l12 15-8-1-4 7-4-19z" fill="#d9343f" stroke="#16181d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M43 40l12 15-8-1-4 7-4-19z" fill="#050506" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
 </svg>
