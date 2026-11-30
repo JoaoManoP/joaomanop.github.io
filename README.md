@@ -1,14 +1,14 @@
 # Keymouse Productions — Site institucional
 
-Site institucional da Keymouse Productions, estúdio independente brasileiro de software.
+Site institucional da Keymouse Productions, casa independente de criação e tecnologia: jogos, animações, audiovisual, softwares e ferramentas.
 
 ## Páginas
-- / — apresentação do estúdio: manifesto, reel das telas dos produtos, produtos selecionados e contato.
-- /products/ — catálogo de produtos com filtro por área.
+- / — apresentação da casa: os quatro pilares, projetos, softwares em suíte, rede de criadores, visão e contato.
+- /products/ — projetos (software e produção criativa) com filtro por frente.
 - /products/milens/ — suíte criativa Milens.
 - /products/simueng/ — laboratório de eletrônica SimuEng.
 - /products/autoeng/ — plataforma de engenharia AutoEng.
-- /studio/ — o estúdio, sua atuação, processo e contato.
+- /studio/ — Sobre: proposta, pilares, ecossistema de produtos, identidade, visão e contato.
 - /journal/ — Caderno: ideias, comunicados e notas de versão.
 - /support/ — disponibilidade dos produtos e perguntas frequentes.
 
