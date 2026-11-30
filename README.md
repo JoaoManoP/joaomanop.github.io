@@ -3,7 +3,7 @@
 Site institucional da Keymouse Productions, estúdio independente brasileiro de software.
 
 ## Páginas
-- / — vitrine do estúdio, com um capítulo de tela cheia para cada produto.
+- / — apresentação do estúdio: manifesto, reel das telas dos produtos, produtos selecionados e contato.
 - /products/ — catálogo de produtos com filtro por área.
 - /products/milens/ — suíte criativa Milens.
 - /products/simueng/ — laboratório de eletrônica SimuEng.
@@ -13,9 +13,9 @@ Site institucional da Keymouse Productions, estúdio independente brasileiro de 
 - /support/ — disponibilidade dos produtos e perguntas frequentes.
 
 ## Sistema visual
-- `assets/km.css`: único arquivo de estilos. Visual escuro cinematográfico: fundo preto, brilhos de luz atrás das capturas, vermelho da marca e uma cor por produto (laranja no Milens, verde no SimuEng, azul no AutoEng).
-- Tipografia: Archivo (Google Fonts), usando o eixo de largura nos títulos.
-- `assets/km.js`: cabeçalho que ganha fundo ao rolar, menu móvel, página atual na navegação e filtro do catálogo.
+- `assets/km.css`: único arquivo de estilos. Linguagem de produtora: fundo escuro, muito espaço entre seções, imagens grandes, uma tipografia (Hanken Grotesk) e vermelho da marca só em detalhes.
+- Logo: `assets/mark.svg`, uma tecla (key) com um cursor (mouse) formando a perna do K.
+- `assets/km.js`: cabeçalho que ganha fundo ao rolar, menu móvel em tela cheia, reel com pausa, página atual na navegação e filtro do catálogo.
 
 ## Imagens
 Capturas locais em WebP em `assets/projects/`. A imagem do SimuEng é uma ilustração conceitual, identificada como tal, não captura do aplicativo. A imagem de compartilhamento (Open Graph) fica em `assets/og-image.jpg`.
